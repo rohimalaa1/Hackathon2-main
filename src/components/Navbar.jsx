@@ -11,16 +11,20 @@ function Navbar({ user, onLogout, onNavigate, onBack, showBack, onCartClick }) {
   };
 
   return (
-    <nav className="navbar navbar-expand-lg sticky-top px-3" style={{ backgroundColor: '#28688b' }}>
+    <nav
+      className="navbar navbar-expand-lg sticky-top px-3"
+      style={{ backgroundColor: '#28688b' }}
+    >
       <div className="container-fluid">
 
         {/* Logo */}
-        <button
-          className="navbar-brand fw-bold btn btn-link text-white text-decoration-none"
+        <div
+          className="navbar-brand fw-bold text-white"
+          style={{ cursor: 'pointer' }}
           onClick={() => handleNavigate('home')}
         >
           🍽️ Smart Food
-        </button>
+        </div>
 
         {/* Hamburger */}
         <button
@@ -39,26 +43,28 @@ function Navbar({ user, onLogout, onNavigate, onBack, showBack, onCartClick }) {
           <ul className="navbar-nav me-auto mb-2 mb-lg-0 text-center text-lg-start">
 
             <li className="nav-item">
-              <button className="nav-link text-white fw-bold btn btn-link w-100 text-lg-start"
-                onClick={() => handleNavigate('home')}>
+              <button
+                className="nav-link text-white bg-transparent border-0 w-100 text-lg-start"
+                onClick={() => handleNavigate('home')}
+              >
                 Marketplace
               </button>
             </li>
 
             <li className="nav-item">
-              <button className="nav-link text-white btn btn-link w-100 text-lg-start">
+              <button className="nav-link text-white bg-transparent border-0 w-100 text-lg-start">
                 Impact
               </button>
             </li>
 
             <li className="nav-item">
-              <button className="nav-link text-white btn btn-link w-100 text-lg-start">
+              <button className="nav-link text-white bg-transparent border-0 w-100 text-lg-start">
                 Recipes
               </button>
             </li>
 
             <li className="nav-item">
-              <button className="nav-link text-white btn btn-link w-100 text-lg-start">
+              <button className="nav-link text-white bg-transparent border-0 w-100 text-lg-start">
                 Community
               </button>
             </li>
@@ -88,11 +94,13 @@ function Navbar({ user, onLogout, onNavigate, onBack, showBack, onCartClick }) {
 
             {/* Back */}
             {showBack && onBack && (
-              <button className="btn btn-outline-light rounded-pill w-100 w-lg-auto"
+              <button
+                className="btn btn-outline-light rounded-pill w-100 w-lg-auto"
                 onClick={() => {
                   onBack();
                   setIsMobileMenuOpen(false);
-                }}>
+                }}
+              >
                 ← Back
               </button>
             )}
