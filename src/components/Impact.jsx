@@ -9,9 +9,7 @@ function Impact() {
 
   return (
     <>
-      <br />
-      <br />
-      <hr />
+      <br /><br /><hr />
       <h2 className="fw-bold mb-4 text-center">Community Impact</h2>
       <section className="container my-5">
         <div className="row text-center">

@@ -41,7 +41,7 @@ function CartModal({ onClose, onCheckout }) {
                     borderRadius: '10px'
                   }}
                   onError={(e) => {
-                    e.target.src = 'https://via.placeholder.com/80x80?text=Food';
+                   e.target.src = 'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80"><rect width="80" height="80" fill="%23f0f0f0"/><text x="50%25" y="50%25" dominant-baseline="middle" text-anchor="middle" font-size="12" fill="%23999">🍔</text></svg>';
                   }}
                 />
               </div>

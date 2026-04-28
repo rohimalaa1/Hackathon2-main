@@ -1,36 +1,12 @@
 import React from 'react';
 
 const offers = [
-  {
-    id: 1,
-    name: "Burger Offer",
-    description: "Delicious burger with fries",
-    image: "/food/burger.jpg",
-    oldPrice: "110 EG",
-    price: "60 EG",
-    left: 3
-  },
-  {
-    id: 2,
-    name: "Nagets Offer",
-    description: "Delicious Nagets with Sauce",
-    image: "/food/chicken.jpg",
-    oldPrice: "170 EG",
-    price: "80 EG",
-    left: 1
-  },
-  {
-    id: 3,
-    name: "Pizza Offer",
-    description: "Delicious Pizza with Halbeno",
-    image: "/food/pizza.jpg",
-    oldPrice: "120 EG",
-    price: "70 EG",
-    left: 4
-  }
+  { id: 1, name: "Burger Offer", description: "Delicious burger with fries", image: "/food/burger.jpg", oldPrice: "110 EG", price: "60 EG", priceValue: 60, left: 3 },
+  { id: 2, name: "Nagets Offer", description: "Delicious Nagets with Sauce", image: "/food/chicken.jpg", oldPrice: "170 EG", price: "80 EG", priceValue: 80, left: 1 },
+  { id: 3, name: "Pizza Offer", description: "Delicious Pizza with Halbeno", image: "/food/pizza.jpg", oldPrice: "120 EG", price: "70 EG", priceValue: 70, left: 4 }
 ];
 
-function FlashOffers({ onDonateClick, onBuyClick, onAddToCart }) {  // ← أضف onAddToCart
+function FlashOffers({ onDonateClick, onBuyClick, onAddToCart }) {
   return (
     <section className="container my-5">
       <h2 className="fw-bold mb-4">⚡ Flash Offers</h2>
@@ -47,30 +23,10 @@ function FlashOffers({ onDonateClick, onBuyClick, onAddToCart }) {  // ← أض�
                   <span className="text-muted text-decoration-line-through">{offer.oldPrice}</span>
                   <span className="fw-bold text-danger fs-5 ms-2">{offer.price}</span>
                 </p>
-                
-                {/* 3 أزرار: Add to Cart, Buy Now, Donate */}
                 <div className="d-flex flex-column gap-2">
-                  {/* Add to Cart */}
-                  <button 
-                    className="btn btn-outline-primary w-100" 
-                    onClick={() => onAddToCart(offer)}
-                  >
-                    🛒 Add to Cart
-                  </button>
-                  {/* Buy Now */}
-                  <button 
-                    className="btn btn-primary w-100" 
-                    onClick={() => onBuyClick(offer)}
-                  >
-                    💳 Buy Now
-                  </button>
-                  {/* Donate */}
-                  <button 
-                    className="btn btn-success w-100" 
-                    onClick={() => onDonateClick(offer)}
-                  >
-                    💚 Donate
-                  </button>
+                  <button className="btn btn-outline-primary w-100" onClick={() => onAddToCart(offer)}>🛒 Add to Cart</button>
+                  <button className="btn btn-primary w-100" onClick={() => onBuyClick(offer)}>💳 Buy Now</button>
+                  <button className="btn btn-success w-100" onClick={() => onDonateClick(offer)}>💚 Donate</button>
                 </div>
               </div>
             </div>
